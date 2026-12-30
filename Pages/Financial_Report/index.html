@@ -13,6 +13,7 @@
     <link href="https://fonts.googleapis.com/css?family=Cairo:500,400,700" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <link rel="stylesheet" href='https://cdnjs.cloudflare.com/ajax/libs/dripicons/2.0.0/webfont.min.css' />
+    <link href="../../css/Common_Style/video-help.css" rel="stylesheet">
 
 
     <link href="../../css/Pages_Style/style.css" rel="styleSheet">
@@ -21,6 +22,11 @@
 </head>
 
 <body>
+    <button type="button" class="video-help-btn opertions-pages" id="openVideoBtn" data-bs-toggle="modal"
+        data-bs-target="#videoModal" title="شرح الشاشة بالفيديو" aria-label="شرح الشاشة بالفيديو">
+        <img src="https://system.ghyum.sa/CasSys/images/Video_icon.svg">
+    </button>
+    
     <div id="content-wrapper">
          <header class="header">
             <div class="navbar-area">
@@ -47,21 +53,21 @@
                             style="font-size: 14px; width: 200px;" aria-labelledby="userDropdown">
                             <!-- item-->
                              <a class="dropdown-item notify-item" href="../Account/index.html" >
-                                <img src="../../images/common/Static/AccountNavIcon.svg"  />
+                                <img src="../../images/common/Static/NavBar/AccountNavIcon.svg"  />
                                 <span>حسابى</span>
                             </a>
                            <a class="dropdown-item notify-item" data-bs-toggle="modal" data-bs-target="#PassWordModal">
-                                <img src="../../images/common/Static/PasswordNavIcon.svg" />
+                                <img src="../../images/common/Static/NavBar/PasswordNavIcon.svg" />
                                 <span>تغيير كلمة السر</span>
                             </a>
                              <a class="dropdown-item notify-item" href="https://ayatt12.github.io/login_v2/Systems.html">
-                                <img src="../../images/common/Static/SystemsNavIcon.svg" />
+                                <img src="../../images/common/Static/NavBar/SystemsNavIcon.svg" />
                                 <span>الانظمة</span>
                             </a>
                             <hr class="dropdown-divider">
                             <!-- item-->
                             <a class="dropdown-item notify-item" href="https://ayatt12.github.io/login_v2/index.html">
-                                <img src="../../images/common/Static/LogoutNavIcon.svg" />
+                                <img src="../../images/common/Static/NavBar/LogoutNavIcon.svg" />
                                 <span>تسجيل الخروج</span>
                             </a>
                         </div>
@@ -291,8 +297,7 @@
                                                             </div>
                                                         </div>
                                                     </div>
-                                                    <div
-                                                        class="col-lg-auto d-flex  radio-container flex-row-reverse flex-wrap">
+                                                    <div class="col-lg-auto d-flex  radio-container flex-row-reverse flex-wrap">
                                                         <div class="form-check form-check-inline">
                                                             <label class="form-check-label" for="all">الكل</label>
                                                             <input class="form-check-input custom" type="radio"
@@ -344,7 +349,7 @@
                                                             <tbody>
                                                                 <tr>
                                                                     <td class="Receipt_Col text-center"><a href="#"><img
-                                                                                src="../../images/common/Static/Pdf.svg"
+                                                                                src="../../images/common/Static/pdf_icons/Pdf.svg"
                                                                                 alt="pdf file link icon"></a></td>
                                                                     <td data-bs-toggle="modal" data-bs-target="#myModal"
                                                                         class="not-in-mobile not-in-tablet">9,999,999.99
@@ -385,7 +390,7 @@
                                                                 </tr>
                                                                 <tr>
                                                                     <td class="text-center">
-                                                                        <a href="#"><img src="../../images/common/Static/Pdf.svg" alt="pdf file link icon"></a>
+                                                                        <a href="#"><img src="../../images/common/Static/pdf_icons/Pdf.svg" alt="pdf file link icon"></a>
                                                                     </td>
                                                                     <td data-bs-toggle="modal" data-bs-target="#myModal"
                                                                         class="not-in-mobile not-in-tablet">9,999,999.99
@@ -430,7 +435,7 @@
                                                                 </tr>
                                                                 <tr>
                                                                     <td class="text-center">
-                                                                        <a href="#"><img src="../../images/common/Static/Pdf.svg"
+                                                                        <a href="#"><img src="../../images/common/Static/pdf_icons/Pdf.svg"
                                                                                 alt="pdf file link icon"></a>
                                                                     </td>
                                                                     <td data-bs-toggle="modal" data-bs-target="#myModal"
@@ -476,7 +481,7 @@
                                                                 </tr>
                                                                 <tr>
                                                                     <td class="text-center">
-                                                                        <a href="#"><img src="../../images/common/Static/Pdf.svg"
+                                                                        <a href="#"><img src="../../images/common/Static/pdf_icons/Pdf.svg"
                                                                                 alt="pdf file link icon"></a>
                                                                     </td>
                                                                     <td data-bs-toggle="modal" data-bs-target="#myModal"
@@ -522,7 +527,7 @@
                                                                 </tr>
                                                                 <tr>
                                                                     <td class="text-center">
-                                                                        <a href="#"><img src="../../images/common/Static/Pdf.svg"
+                                                                        <a href="#"><img src="../../images/common/Static/pdf_icons/Pdf.svg"
                                                                                 alt="pdf file link icon"></a>
                                                                     </td>
                                                                     <td data-bs-toggle="modal" data-bs-target="#myModal"
@@ -568,7 +573,7 @@
                                                                 </tr>
                                                                 <tr>
                                                                     <td class="text-center">
-                                                                        <a href="#"><img src="../../images/common/Static/Pdf.svg"
+                                                                        <a href="#"><img src="../../images/common/Static/pdf_icons/Pdf.svg"
                                                                                 alt="pdf file link icon"></a>
                                                                     </td>
                                                                     <td data-bs-toggle="modal" data-bs-target="#myModal"
@@ -614,7 +619,7 @@
                                                                 </tr>
                                                                 <tr>
                                                                     <td class="text-center">
-                                                                        <a href="#"><img src="../../images/common/Static/Pdf.svg"
+                                                                        <a href="#"><img src="../../images/common/Static/pdf_icons/Pdf.svg"
                                                                                 alt="pdf file link icon"></a>
                                                                     </td>
                                                                     <td data-bs-toggle="modal" data-bs-target="#myModal"
@@ -660,7 +665,7 @@
                                                                 </tr>
                                                                 <tr>
                                                                     <td class="text-center">
-                                                                        <a href="#"><img src="../../images/common/Static/Pdf.svg"
+                                                                        <a href="#"><img src="../../images/common/Static/pdf_icons/Pdf.svg"
                                                                                 alt="pdf file link icon"></a>
                                                                     </td>
                                                                     <td data-bs-toggle="modal" data-bs-target="#myModal"
@@ -706,7 +711,7 @@
                                                                 </tr>
                                                                 <tr>
                                                                     <td class="text-center">
-                                                                        <a href="#"><img src="../../images/common/Static/Pdf.svg"
+                                                                        <a href="#"><img src="../../images/common/Static/pdf_icons/Pdf.svg"
                                                                                 alt="pdf file link icon"></a>
                                                                     </td>
                                                                     <td data-bs-toggle="modal" data-bs-target="#myModal"
@@ -752,7 +757,7 @@
                                                                 </tr>
                                                                 <tr>
                                                                     <td class="text-center">
-                                                                        <a href="#"><img src="../../images/common/Static/Pdf.svg"
+                                                                        <a href="#"><img src="../../images/common/Static/pdf_icons/Pdf.svg"
                                                                                 alt="pdf file link icon"></a>
                                                                     </td>
                                                                     <td data-bs-toggle="modal" data-bs-target="#myModal"
@@ -798,7 +803,7 @@
                                                                 </tr>
                                                                 <tr>
                                                                     <td class="text-center">
-                                                                        <a href="#"><img src="../../images/common/Static/Pdf.svg"
+                                                                        <a href="#"><img src="../../images/common/Static/pdf_icons/Pdf.svg"
                                                                                 alt="pdf file link icon"></a>
                                                                     </td>
                                                                     <td data-bs-toggle="modal" data-bs-target="#myModal"
@@ -844,7 +849,7 @@
                                                                 </tr>
                                                                 <tr>
                                                                     <td class="text-center">
-                                                                        <a href="#"><img src="../../images/common/Static/Pdf.svg"
+                                                                        <a href="#"><img src="../../images/common/Static/pdf_icons/Pdf.svg"
                                                                                 alt="pdf file link icon"></a>
                                                                     </td>
                                                                     <td data-bs-toggle="modal" data-bs-target="#myModal"
@@ -890,7 +895,7 @@
                                                                 </tr>
                                                                 <tr>
                                                                     <td class="text-center">
-                                                                        <a href="#"><img src="../../images/common/Static/Pdf.svg"
+                                                                        <a href="#"><img src="../../images/common/Static/pdf_icons/Pdf.svg"
                                                                                 alt="pdf file link icon"></a>
                                                                     </td>
                                                                     <td data-bs-toggle="modal" data-bs-target="#myModal"
@@ -936,7 +941,7 @@
                                                                 </tr>
                                                                 <tr>
                                                                     <td class="text-center">
-                                                                        <a href="#"><img src="../../images/common/Static/Pdf.svg"
+                                                                        <a href="#"><img src="../../images/common/Static/pdf_icons/Pdf.svg"
                                                                                 alt="pdf file link icon"></a>
                                                                     </td>
                                                                     <td data-bs-toggle="modal" data-bs-target="#myModal"
@@ -982,7 +987,7 @@
                                                                 </tr>
                                                                 <tr>
                                                                     <td class="text-center">
-                                                                        <a href="#"><img src="../../images/common/Static/Pdf.svg"
+                                                                        <a href="#"><img src="../../images/common/Static/pdf_icons/Pdf.svg"
                                                                                 alt="pdf file link icon"></a>
                                                                     </td>
                                                                     <td data-bs-toggle="modal" data-bs-target="#myModal"

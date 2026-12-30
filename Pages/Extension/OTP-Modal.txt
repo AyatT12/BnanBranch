@@ -1,0 +1,285 @@
+html : 
+ <div class="modal fade" id="RenterCheck" tabindex="-1" aria-labelledby="RenterCheckLabel" aria-hidden="true" data-bs-backdrop="static">
+            <div class="modal-dialog  modal-dialog-centered">
+                <div class="modal-content">
+                    <div class="modal-header RenterCheck-header border-0">
+                        <button type="button" class="btn-close m-0 p-1 RenterCheck-close" data-bs-dismiss="modal"
+                            aria-label="Close"></button>
+                        <h1 class="modal-title fs-5 m-auto" id="RenterCheckLabel"> التحقق من المستأجر </h1>
+                    </div>
+                    <div class="modal-body">
+                        <div class="row justify-content-center g-1 g-md-2">
+                            <div class="col-auto">
+                                <button class="custom-img-button"><img
+                                        src="../../images/common/Static/messages_icons/email.svg"></button>
+
+                            </div>
+                            <div class="col-auto">
+                                <button class="custom-img-button"><img
+                                        src="../../images/common/Static/messages_icons/sms.svg"></button>
+                            </div>
+                            <div class="col-auto">
+                                <button class="custom-img-button"><img
+                                        src="../../images/common/Static/messages_icons/whatsup.svg"></button>
+                            </div>
+                        </div>
+                        <form class="otc mt-3" name="one-time-code" id="RenterCheck-otc">
+                            <div class="row flex-row-reverse justify-content-center align-items-center text-center">
+                                <p>من فضلك ادخل رمز التحقق المرسل</p>
+                                <div class="col-md-auto">
+                                    <legend>
+                                        رمز التحقق
+                                    </legend>
+                                </div>
+                                <div class="col-md-auto">
+                                    <div>
+                                        <input type="number" class="RenterCheck-OTP OTP" pattern="[0-9]*" value=""
+                                            inputtype="numeric" autocomplete="one-time-code" id="RenterCheck-otc-1"
+                                            name="RenterCheck-otc-1">
+                                        <input type="number" class="RenterCheck-OTP OTP" pattern="[0-9]*" min="0"
+                                            max="9" maxlength="1" value="" inputtype="numeric" id="RenterCheck-otc-2"
+                                            name="RenterCheck-otc-2" required>
+                                        <input type="number" class="RenterCheck-OTP OTP" pattern="[0-9]*" min="0"
+                                            max="9" maxlength="1" value="" inputtype="numeric" id="RenterCheck-otc-3"
+                                            name="RenterCheck-otc-3" required>
+                                        <input type="number" class="RenterCheck-OTP OTP" pattern="[0-9]*" min="0"
+                                            max="9" maxlength="1" value="" inputtype="numeric" id="RenterCheck-otc-4"
+                                            name="RenterCheck-otc-4" required>
+                                        <input type="number" class="RenterCheck-OTP OTP" pattern="[0-9]*" min="0"
+                                            max="9" maxlength="1" value="" inputtype="numeric" id="RenterCheck-otc-5"
+                                            name="RenterCheck-otc-5" required>
+                                        <input type="number" class="RenterCheck-OTP OTP" pattern="[0-9]*" min="0"
+                                            max="9" maxlength="1" value="" inputtype="numeric" id="RenterCheck-otc-6"
+                                            name="RenterCheck-otc-6" required>
+                                    </div>
+
+                                </div>
+                                <div class="px-1 row requird-field-row-last">
+                                    <span class="invalid-feedback text-center">الرمز المدخل غير صحيح </span>
+                                </div>
+                                <p class="modal-title w-100 my-2" style="font-size: .7rem;">
+                                    رمز التحقق تنتهي صلاحيته بعد<span id="RenterCheckTimer">05:00</span>
+                                </p>
+                            </div>
+
+                            <div class="row  justify-content-center g-2 flex-row-reverse">
+                                 <div class="col-auto">
+                                    <button type="button" class="btn check-btn RenterCheck-btn  px-5 py-1"
+                                        disabled="true" id="Contract-Conclusion">
+                                        <div class="systems-check d-none" id="Contract-Conclusion-check">
+                                            <i class="fa-solid fa-check text-white"></i>
+                                        </div>
+                                        موافق
+                                    </button>
+                                </div>
+                                <div class="col-auto">
+                                    <button type="button" class="btn  check-btn  RenterCheck-btn px-5 py-1 text-center"
+                                        disabled="true" id="rentarCheck">
+                                        <div class="systems-check d-none" id="rentarCheck-check"> <i
+                                                class="fa-solid fa-check text-white"></i> </div> غير موافق
+                                    </button>
+                                </div>
+
+                            </div>
+
+                        </form>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+=========================================================================================================
+
+
+style :
+ <style>
+        .custom-img-button {
+            min-width: 95px;
+            height: 100%;
+            border-radius: 8px;
+            padding: 15px;
+            gap: 10px;
+            box-shadow: 0px 1px 4px 0px rgb(255, 150, 38, 25%);
+            border: none;
+            background-color: transparent;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .custom-img-button:hover {
+            box-shadow: 0px 3px 4px 0px rgb(255, 150, 38, 40%);
+            background-color: rgb(255, 150, 38, 30%);
+
+        }
+
+        .Btnloader {
+            width: 22px;
+            height: 22px;
+            border: 3px solid #ccc;
+            border-top-color: #FF9626;
+            border-radius: 50%;
+            animation: spin 0.8s linear infinite;
+        }
+
+        @keyframes spin {
+            to {
+                transform: rotate(360deg);
+            }
+        }
+    </style>
+
+=========================================================================================================
+
+script :
+
+  <script>
+            document.addEventListener("DOMContentLoaded", () => {
+
+                const modal = document.getElementById("RenterCheck");
+                const otpInputs = modal.querySelectorAll(".RenterCheck-OTP");
+                const agreeBtn = document.getElementById("Contract-Conclusion");
+                const refuseBtn = document.getElementById("rentarCheck");
+                const timerEl = document.getElementById("RenterCheckTimer");
+
+                let timerInterval;
+                let totalSeconds = 300;
+
+
+                /* ================= timer ================= */
+                function startTimer() {
+                    clearInterval(timerInterval);
+                    totalSeconds = 300;
+
+                    updateTimerText();
+
+                    timerInterval = setInterval(() => {
+                        totalSeconds--;
+
+                        if (totalSeconds <= 0) {
+                            clearInterval(timerInterval);
+                            timerEl.textContent = "00:00";
+                            disableButtons();
+                        } else {
+                            updateTimerText();
+                        }
+                    }, 1000);
+                }
+
+                function updateTimerText() {
+                    const min = String(Math.floor(totalSeconds / 60)).padStart(2, "0");
+                    const sec = String(totalSeconds % 60).padStart(2, "0");
+                    timerEl.textContent = `${min}:${sec}`;
+                }
+                /* ================= Loader ================= */
+                function showLoader(btn) {
+                    const img = btn.querySelector("img");
+
+
+                    btn.dataset.originalImg = img.outerHTML;
+
+
+                    img.remove();
+                    btn.insertAdjacentHTML(
+                        "beforeend",
+                        `<span class="Btnloader"></span>`
+                    );
+                }
+
+                function hideLoader(btn) {
+                    const loader = btn.querySelector(".Btnloader");
+                    if (loader) loader.remove();
+
+
+                    btn.insertAdjacentHTML(
+                        "beforeend",
+                        btn.dataset.originalImg
+                    );
+                }
+
+                /* ================= add foucs to otp inputs ================= */
+                function focusFirstOtp() {
+                    otpInputs.forEach(input => input.value = "");
+                    otpInputs[0].focus();
+                    disableButtons();
+                }
+
+                otpInputs.forEach((input, index) => {
+
+                    input.addEventListener("input", () => {
+                        input.value = input.value.slice(0, 1);
+
+                        if (input.value && otpInputs[index + 1]) {
+                            otpInputs[index + 1].focus();
+                        }
+
+                        checkOtpComplete();
+                    });
+
+                    input.addEventListener("keydown", (e) => {
+                        if (e.key === "Backspace" && !input.value && otpInputs[index - 1]) {
+                            otpInputs[index - 1].focus();
+                        }
+                    });
+                });
+
+                function checkOtpComplete() {
+                    const complete = [...otpInputs].every(input => input.value !== "");
+                    agreeBtn.disabled = !complete;
+                    refuseBtn.disabled = !complete;
+                }
+
+                function disableButtons() {
+                    agreeBtn.disabled = true;
+                    refuseBtn.disabled = true;
+                }
+
+                /* ================= send methods ================= */
+                function sendViaEmail(btn) {
+                    showLoader(btn);
+                    console.log("Email");
+
+                    setTimeout(() => {
+                        hideLoader(btn);
+                        focusFirstOtp();
+                    }, 1500);
+                }
+
+                function sendViaSMS(btn) {
+                    showLoader(btn);
+                    console.log("SMS");
+
+                    setTimeout(() => {
+                        focusFirstOtp();
+                        hideLoader(btn);
+                    }, 1500);
+                }
+
+                function sendViaWhatsApp(btn) {
+                    showLoader(btn);
+                    console.log("WhatsApp");
+
+                    setTimeout(() => {
+                        hideLoader(btn);
+                        focusFirstOtp();
+                    }, 1500);
+                }
+
+
+                /* ================= click handle ================= */
+                modal.querySelectorAll(".custom-img-button").forEach((btn, index) => {
+                    btn.addEventListener("click", () => {
+
+                        startTimer();
+
+                        if (index === 0) sendViaEmail(btn);
+                        if (index === 1) sendViaSMS(btn);
+                        if (index === 2) sendViaWhatsApp(btn);
+                    });
+                });
+
+
+            });
+        </script>

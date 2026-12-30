@@ -22,6 +22,8 @@
     <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.10.0/font/bootstrap-icons.min.css"
         rel="stylesheet">
     <link href="../../css/Common_Style/NavBar.css" rel="stylesheet">
+    <link href="../../css/Common_Style/video-help.css" rel="stylesheet">
+
     <!-- <link href="../../css/CreateContract__Style/english-style.css" rel="styleSheet"> -->
 
     <style>
@@ -31,13 +33,13 @@
             aspect-ratio: 893 / 429;
             position: relative;
         }
-    
+
         #shape-canvas {
             width: 100%;
             height: 100%;
             display: block;
         }
-    
+
         .modal-title {
             color: #FF9626;
             text-shadow: 1px 4px 4px rgb(187 187 187 / 68%);
@@ -45,17 +47,17 @@
             letter-spacing: 0.32px;
             text-align: center;
         }
-    
+
         #ContractDraftConfirmationLabel {
             text-shadow: none;
             font-size: 1.1rem;
         }
-    
+
         #DraftContractNumber {
             font-size: 1rem;
             font-weight: 600;
         }
-    
+
         .channel-option-btn {
             display: flex;
             flex-direction: column;
@@ -67,17 +69,17 @@
             background-color: #fff;
             transition: all 0.2s ease-in-out;
         }
-    
+
         @media (max-width: 375px) {
             .modal-header .modal-title {
                 font-size: 1rem;
             }
-    
+
             #DraftContractNumber {
                 font-size: .9rem;
             }
         }
-    
+
         /* /////////////////////////////////////// */
         .autocomplete-items {
             display: none;
@@ -93,7 +95,7 @@
             min-width: 150px;
             left: -10000px;
         }
-    
+
         .autocomplete-arrow {
             position: fixed;
             z-index: 10000;
@@ -106,6 +108,11 @@
 </head>
 
 <body>
+     <button type="button" class="video-help-btn" id="openVideoBtn" data-bs-toggle="modal"
+        data-bs-target="#videoModal" title="شرح الشاشة بالفيديو" aria-label="شرح الشاشة بالفيديو">
+        <img src="https://system.ghyum.sa/CasSys/images/Video_icon.svg">
+    </button>
+
     <div id="content-wrapper">
         <header class="header">
             <div class="navbar-area">
@@ -226,8 +233,7 @@
                                 السيارات
                             </h1>
                             <div class="Name_status">
-                                <span class="extra-small-mobile m-0"> الرئيسي </span> <span
-                                    class="BranchStatus">موقوف</span>
+                                <span class="extra-small-mobile m-0"> الرئيسي </span>
                             </div>
                         </div>
                         <a href="#">
@@ -428,8 +434,7 @@
                                                                             class="border-0 bg-transparent Upload-Photo-Button"
                                                                             data-bs-toggle="modal" href="#IDphoto-modal"
                                                                             data-active-icon="../../images/common/Static/CreateContract/ID photo icon.svg"
-                                                                            data-initial-icon="../../images/common/Static/CreateContract/nonActive ID photo icon.svg"
-                                                                            style="display: none;">
+                                                                            data-initial-icon="../../images/common/Static/CreateContract/nonActive ID photo icon.svg">
                                                                             <img src="../../images/common/Static/CreateContract/nonActive ID photo icon.svg"
                                                                                 style="width: 50px;">
                                                                         </button>
@@ -564,11 +569,16 @@
                                                                 </div>
                                                                 <div class="row">
                                                                     <div class="col-md-6">
-                                                                        <label for="nationality-Renter" class="form-label ">الجنسية</label>
-                                                                        <input type="text" id="nationality-Renter" class="form-control  inputs-style" name="nationality-Renter">
-                                                                        <div id="autocomplete-Nationalities1" class="autocomplete-items"></div>
+                                                                        <label for="nationality-Renter"
+                                                                            class="form-label ">الجنسية</label>
+                                                                        <input type="text" id="nationality-Renter"
+                                                                            class="form-control  inputs-style"
+                                                                            name="nationality-Renter">
+                                                                        <div id="autocomplete-Nationalities1"
+                                                                            class="autocomplete-items"></div>
                                                                         <div class="px-1 requird-field-row">
-                                                                            <span class="requird-field">الحقل مطلوب</span>
+                                                                            <span class="requird-field">الحقل
+                                                                                مطلوب</span>
                                                                         </div>
                                                                     </div>
                                                                     <div class="col-auto col-md-6">
@@ -618,7 +628,8 @@
                                                                         <input type="text" id="tenant-workplace"
                                                                             class="form-control  inputs-style "
                                                                             name="tenant-workplace">
-                                                                        <div id="autocomplete-workplace1" class="autocomplete-items"></div>
+                                                                        <div id="autocomplete-workplace1"
+                                                                            class="autocomplete-items"></div>
                                                                         <div class="px-1 requird-field-row">
                                                                             <span class="requird-field d-none">الحقل
                                                                                 مطلوب</span>
@@ -632,7 +643,8 @@
                                                                         <input type="text" id="Region-city-tenant"
                                                                             class="form-control  inputs-style"
                                                                             name="Region-city-tenant">
-                                                                        <div id="autocomplete-Cities1" class="autocomplete-items"></div>
+                                                                        <div id="autocomplete-Cities1"
+                                                                            class="autocomplete-items"></div>
                                                                         <div class="px-1 requird-field-row">
                                                                             <span class="requird-field">الحقل
                                                                                 مطلوب</span>
@@ -1423,7 +1435,8 @@
                                                                         <input type="text" id="nationality-Driver"
                                                                             class="form-control inputs-style"
                                                                             name="nationality-Driver">
-                                                                        <div id="autocomplete-Nationalities2" class="autocomplete-items"></div>
+                                                                        <div id="autocomplete-Nationalities2"
+                                                                            class="autocomplete-items"></div>
 
                                                                         <div class="px-1 requird-field-row">
                                                                             <span class="requird-field">الحقل
@@ -1496,7 +1509,8 @@
                                                                         <input type="text" id="driver-workplace"
                                                                             name="driver-workplace"
                                                                             class="form-control  inputs-style">
-                                                                        <div id="autocomplete-workplace2" class="autocomplete-items"></div>
+                                                                        <div id="autocomplete-workplace2"
+                                                                            class="autocomplete-items"></div>
                                                                         <div class="px-1 requird-field-row">
                                                                             <span class="requird-field d-none">الحقل
                                                                                 مطلوب
@@ -1515,7 +1529,8 @@
                                                                         <input type="text" id="Region-city-driver"
                                                                             name="Region-city-driver"
                                                                             class="form-control  inputs-style">
-                                                                        <div id="autocomplete-Cities2" class="autocomplete-items"></div>
+                                                                        <div id="autocomplete-Cities2"
+                                                                            class="autocomplete-items"></div>
 
                                                                         <div class="px-1 requird-field-row">
                                                                             <span class="requird-field">الحقل
@@ -1962,7 +1977,7 @@
                                                                         <input type="text" id="nationality-AddDriver"
                                                                             name="nationality-AddDriver"
                                                                             class="form-control inputs-style">
-                                                                       <div id="autocomplete-Nationalities3"
+                                                                        <div id="autocomplete-Nationalities3"
                                                                             class="autocomplete-items"></div>
                                                                         <div class="px-1 requird-field-row">
                                                                             <span class="requird-field">الحقل
@@ -2466,7 +2481,8 @@
                                             <div class="form-card">
                                                 <div class="row virtual-check-row">
                                                     <div class="col d-flex flex-column virtual-check-data">
-                                                        <div class="row g-2 flex-row-reverse justify-content-between CurrentReadingg_row">
+                                                        <div
+                                                            class="row g-2 flex-row-reverse justify-content-between CurrentReadingg_row">
                                                             <div class="col">
                                                                 <div class="row flex-row-reverse align-items-start g-2">
                                                                     <div class="col-auto centered-input-label ">
@@ -2501,15 +2517,19 @@
                                                                 </button>
                                                             </div>
                                                         </div>
-                                                        <div class="row g-2 CurrentReadingg_row" style="gap:5px;margin-bottom: 20px;">
-                                                    <div class="col-auto">
-                                                        <label for="ContractConclusionChkBox">للحفظ وتجاوز هذه المرحلة</label>
-                                                    </div>
-                                                    <div class="col-auto p-0" style="height:20px">
-                                                        <input type="checkbox" name="ContractConclusion" id="ContractConclusionChkBox" value="contract-conclusion" autocomplete="off">
-                                                    </div>
+                                                        <div class="row g-2 CurrentReadingg_row"
+                                                            style="gap:5px;margin-bottom: 20px;">
+                                                            <div class="col-auto">
+                                                                <label for="ContractConclusionChkBox">للحفظ وتجاوز هذه
+                                                                    المرحلة</label>
+                                                            </div>
+                                                            <div class="col-auto p-0" style="height:20px">
+                                                                <input type="checkbox" name="ContractConclusion"
+                                                                    id="ContractConclusionChkBox"
+                                                                    value="contract-conclusion" autocomplete="off">
+                                                            </div>
 
-                                                </div>
+                                                        </div>
                                                         <div class="row virtual-check-images-row">
                                                             <div class="upload__box d-flex">
                                                                 <div class="upload_img-wrap_inner">
@@ -2548,14 +2568,21 @@
                                                     <div class="col-md-12 col-auto virtual-check-table mt-xl-0">
                                                         <div class="table-container-single">
                                                             <div class="table-scroll">
-                                                                <table class="table table-bordered table-hover Checkup-table" id="checkupTable">
+                                                                <table
+                                                                    class="table table-bordered table-hover Checkup-table"
+                                                                    id="checkupTable">
                                                                     <thead>
                                                                         <tr>
                                                                             <th>الفحص</th>
                                                                             <th>
-                                                                                <div class="row g-1 d-flex justify-content-end align-items-center" style="gap:5px;">
-                                                                                    <div class="col-auto">بنود الفحص</div>
-                                                                                    <div class="col-auto p-0" style="height:20px;"><input type="checkbox" id="All_Check_items">
+                                                                                <div class="row g-1 d-flex justify-content-end align-items-center"
+                                                                                    style="gap:5px;">
+                                                                                    <div class="col-auto">بنود الفحص
+                                                                                    </div>
+                                                                                    <div class="col-auto p-0"
+                                                                                        style="height:20px;"><input
+                                                                                            type="checkbox"
+                                                                                            id="All_Check_items">
                                                                                     </div>
                                                                                 </div>
                                                                             </th>
@@ -2608,7 +2635,8 @@
                                                         <div class="col-md-6 col-lg-4">
                                                             <div class="row flex-row-reverse align-items-start gx-2">
                                                                 <div class="col-auto centered-input-label">
-                                                                    <label id="days-number" for="days-number-input"> عدد الأيام</label>
+                                                                    <label id="days-number" for="days-number-input"> عدد
+                                                                        الأيام</label>
                                                                 </div>
                                                                 <div class="col-auto DaysNoFixPaddin">
                                                                     <input type="tel" class="form-control1 form-control"
@@ -2620,29 +2648,36 @@
                                                                 </div>
                                                             </div>
                                                         </div>
-                                                        <div class="col-md-6 col-lg-4 External-delegation-col centered-input-label">
+                                                        <div
+                                                            class="col-md-6 col-lg-4 External-delegation-col centered-input-label">
                                                             <div class="form-check Driver-checks mb-3">
-                                                                <label class="form-check-label" for="External-delegation-checkbox"> تفويض
+                                                                <label class="form-check-label"
+                                                                    for="External-delegation-checkbox"> تفويض
                                                                     الخارجي</label>
-                                                                <input class="External-delegation-input form-check-input" type="checkbox" name='External-delegation-checkbox'
+                                                                <input
+                                                                    class="External-delegation-input form-check-input"
+                                                                    type="checkbox" name='External-delegation-checkbox'
                                                                     value="checked" id="External-delegation-checkbox">
                                                             </div>
                                                         </div>
-                                                        <div class="col-md-6 col-lg-4" id="External-delegation-container">
+                                                        <div class="col-md-6 col-lg-4"
+                                                            id="External-delegation-container">
                                                             <div class="row flex-row-reverse align-items-start gx-2">
 
                                                                 <div class="col col-md-7 DaysNoFixPaddin">
-                                                                    <input type="text" class="form-control inputs-style" id="country" name="country" autocomplete="off">
-                                                                    <div id="autocomplete-country" class="autocomplete-items"></div>
+                                                                    <input type="text" class="form-control inputs-style"
+                                                                        id="country" name="country" autocomplete="off">
+                                                                    <div id="autocomplete-country"
+                                                                        class="autocomplete-items"></div>
                                                                     <div class="row requird-field-row-last">
                                                                         <span class="requird-field">الحقل مطلوب</span>
                                                                     </div>
                                                                 </div>
-                                                        
+
                                                             </div>
-                                                        </div>  
+                                                        </div>
                                                     </div>
-                                                     <div class="row flex-row-reverse">
+                                                    <div class="row flex-row-reverse">
                                                         <div class="col-md-6 col-lg-4">
                                                             <div class="row flex-row-reverse align-items-start gx-2">
                                                                 <div class="col-auto centered-input-label"><label
@@ -2686,7 +2721,7 @@
                                                                 </div>
                                                             </div>
                                                         </div>
-                                                     </div>
+                                                    </div>
                                                     <div class="row flex-row-reverse">
                                                         <div class="col-md-6 col-lg-4 Contract-Value-Col">
                                                             <div class="row flex-row-reverse align-items-center g-2 centered-input-label"
@@ -2718,12 +2753,13 @@
                                                                     </div>
                                                                 </div>
                                                             </div>
-                                                        </div>  
+                                                        </div>
                                                     </div>
                                                     <div class="col-md-6 col-lg-4 mb-3">
                                                         <div class="row flex-row-reverse align-items-center gx-2">
                                                             <div class="col-auto d-flex align-items-center"
-                                                                id="discount-percentage"> <label for="discount-percentage-input" class="mb-md-0">نسبة
+                                                                id="discount-percentage"> <label
+                                                                    for="discount-percentage-input" class="mb-md-0">نسبة
                                                                     الخصم</label></div>
                                                             <div class="col-auto"><input type="tel"
                                                                     class="form-control1 form-control"
@@ -2946,74 +2982,84 @@
 
         </footer>
         <!-- %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% -->
-  <div class="modal fade" id="TechnicalCheckUp" aria-hidden="true" aria-labelledby="TechnicalCheckUpLabel"
-     tabindex="-1" data-bs-backdrop="static" data-bs-keyboard="false">
-    <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable TechnicalCheckup-modalDialog modal-lg ">
-        <div class="modal-content">
-            <div class="modal-header text-center border-0">
-                <button type="button" class="btn-close m-0 p-1" data-bs-dismiss="modal"
-                        aria-label="Close"></button>
-            </div>
-            <div class="modal-body p-2">
-                <div class="container">
-                    <div class="row gap-1 flex-column-reverse flex-lg-row">
-                        <div class="col d-flex flex-column justify-content-center ">
-                            <div class="car-container m-1">
-                                <div class="canvas-wrapper">
-                                    <canvas id="shape-canvas"></canvas>
+        <div class="modal fade" id="TechnicalCheckUp" aria-hidden="true" aria-labelledby="TechnicalCheckUpLabel"
+            tabindex="-1" data-bs-backdrop="static" data-bs-keyboard="false">
+            <div
+                class="modal-dialog modal-dialog-centered modal-dialog-scrollable TechnicalCheckup-modalDialog modal-lg ">
+                <div class="modal-content">
+                    <div class="modal-header text-center border-0">
+                        <button type="button" class="btn-close m-0 p-1" data-bs-dismiss="modal"
+                            aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body p-2">
+                        <div class="container">
+                            <div class="row gap-1 flex-column-reverse flex-lg-row">
+                                <div class="col d-flex flex-column justify-content-center ">
+                                    <div class="car-container m-1">
+                                        <div class="canvas-wrapper">
+                                            <canvas id="shape-canvas"></canvas>
+                                        </div>
+                                    </div>
+                                    <div class="row align-items-center">
+                                        <div class="col d-flex justify-content-start Undo-Redo-Container">
+                                            <button id="undo-btn" class="undo-redo-btn">
+                                                <img src="../../images/common/Static/TechnicalCheckup/undo.svg">
+                                            </button>
+                                            <button id="redo-btn" class="undo-redo-btn mx-2">
+                                                <img src="../../images/common/Static/TechnicalCheckup/redo.svg">
+                                            </button>
+                                            <button id="delete-mark-btn" class="TechnicalCheckUp-Btn p-2">
+                                                <img src="../../images/common/Static/delete.svg" style="height: 25px;">
+                                            </button>
+                                        </div>
+                                    </div>
                                 </div>
+                                <div class="col-lg-auto text-center">
+                                    <div class="row flex-lg-column g-3 justify-content-end"
+                                        id="TechnicalCheckUp-container">
+                                        <div class="col-6 col-lg-12">
+                                            <button id="bend-in-body-btn" class="TechnicalCheckUp-Btn gap-1 w-100 p-2">
+                                                <img
+                                                    src="../../images/common/Static/TechnicalCheckup/bend-in-body.svg">انحناء
+                                                الهيكل
+                                            </button>
+                                        </div>
+                                        <div class="col-6 col-lg-12">
+                                            <button id="very-deep-scratch-btn"
+                                                class="TechnicalCheckUp-Btn gap-1 w-100 p-2">
+                                                <img
+                                                    src="../../images/common/Static/TechnicalCheckup/very-deep-scratch.svg">خدش
+                                                عميق جدًا
+                                            </button>
+                                        </div>
+                                        <div class="col-6 col-lg-12">
+                                            <button id="deep-scratch-btn" class="TechnicalCheckUp-Btn gap-1 w-100 p-2">
+                                                <img src="../../images/common/Static/TechnicalCheckup/deep-scratch.svg">
+                                                خدش عميق
+                                            </button>
+                                        </div>
+                                        <div class="col-6 col-lg-12">
+                                            <button id="small-scratch-btn" class="TechnicalCheckUp-Btn gap-1 w-100 p-2">
+                                                <img
+                                                    src="../../images/common/Static/TechnicalCheckup/small-scratch.svg">
+                                                خدش بسيط
+                                            </button>
+                                        </div>
+                                        <div class="col-6 col-lg-12 d-none d-lg-block">
+                                            <hr class="my-1">
+                                        </div>
+                                        <div class="col-6 col-lg-12">
+                                            <button id="save-btn" class="check-btn w-100">حفظ</button>
+                                        </div>
+                                    </div>
+                                </div>
+
                             </div>
-                            <div class="row align-items-center">
-                                <div class="col d-flex justify-content-start Undo-Redo-Container">
-                                    <button id="undo-btn" class="undo-redo-btn">
-                                        <img src="../../images/common/Static/TechnicalCheckup/undo.svg">
-                                    </button>
-                                    <button id="redo-btn" class="undo-redo-btn mx-2">
-                                        <img src="../../images/common/Static/TechnicalCheckup/redo.svg">
-                                    </button>
-                                    <button id="delete-mark-btn" class="TechnicalCheckUp-Btn p-2">
-                                        <img src="../../images/common/Static/delete.svg" style="height: 25px;">
-                                    </button>
-                                </div>
                         </div>
-                        </div>
-                        <div class="col-lg-auto text-center">
-                            <div class="row flex-lg-column g-3 justify-content-end" id="TechnicalCheckUp-container">
-                                <div class="col-6 col-lg-12">
-                                    <button id="bend-in-body-btn" class="TechnicalCheckUp-Btn gap-1 w-100 p-2">
-                                        <img src="../../images/common/Static/TechnicalCheckup/bend-in-body.svg">انحناء الهيكل
-                                    </button>
-                                </div>
-                                <div class="col-6 col-lg-12">
-                                    <button id="very-deep-scratch-btn" class="TechnicalCheckUp-Btn gap-1 w-100 p-2">
-                                        <img src="../../images/common/Static/TechnicalCheckup/very-deep-scratch.svg">خدش عميق جدًا
-                                    </button>
-                                </div>
-                                <div class="col-6 col-lg-12">
-                                    <button id="deep-scratch-btn" class="TechnicalCheckUp-Btn gap-1 w-100 p-2">
-                                        <img src="../../images/common/Static/TechnicalCheckup/deep-scratch.svg"> خدش عميق
-                                    </button>
-                                </div>
-                                <div class="col-6 col-lg-12">
-                                    <button id="small-scratch-btn" class="TechnicalCheckUp-Btn gap-1 w-100 p-2">
-                                        <img src="../../images/common/Static/TechnicalCheckup/small-scratch.svg"> خدش بسيط
-                                    </button>
-                                </div>
-                                <div class="col-6 col-lg-12 d-none d-lg-block">
-                                    <hr class="my-1">
-                                </div>
-                                <div class="col-6 col-lg-12">
-                                    <button id="save-btn" class="check-btn w-100">حفظ</button>
-                                </div>
-                            </div>
-                        </div>
-                        
                     </div>
                 </div>
             </div>
         </div>
-    </div>
-</div>
         <!-- %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% -->
         <div class="modal fade" id="signature-modal" tabindex="-1" aria-labelledby="PicignaturPopupModalLabel"
             data-bs-backdrop="static" data-bs-keyboard="false" aria-hidden="true">
@@ -3283,8 +3329,7 @@
                         الرجاء اختيار وسيلة التواصل المناسبة للمستأجر
                     </h2>
 
-                    <div class="d-flex gap-3 justify-content-center flex-wrap flex-md-row m-auto"
-                        id="channelRow">
+                    <div class="d-flex gap-3 justify-content-center flex-wrap flex-md-row m-auto" id="channelRow">
 
                         <button type="button" class="btn channel-option-btn" onclick="selectChannel('whatsapp', this)">
                             <span class="channel-icon-wrap bg-opacity-10 text-success">
@@ -3393,14 +3438,19 @@
                     <div class="form-text text-end mt-1"><span id="noteCharCount">0</span>/80</div>
                 </div>
                 <div class="modal-footer d-flex justify-content-start">
-                    <button type="button" class="sinature-Btn-Card bg-transparent border-0 p-2" id="saveNoteBtn"><img src="../../images/common/Static/signature/save.svg"></button>
-                    <button type="button" class="sinature-Btn-Card bg-transparent border-0 p-2" id="deleteNoteBtn"  style="display:none;"><img src="../../images/common/Static/delete (2).svg"></button>
+                    <button type="button" class="sinature-Btn-Card bg-transparent border-0 p-2" id="saveNoteBtn"><img
+                            src="../../images/common/Static/signature/save.svg"></button>
+                    <button type="button" class="sinature-Btn-Card bg-transparent border-0 p-2" id="deleteNoteBtn"
+                        style="display:none;"><img src="../../images/common/Static/delete (2).svg"></button>
                 </div>
             </div>
         </div>
     </div>
 
     <script src="https://cdn.jsdelivr.net/npm/heic2any/dist/heic2any.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/dcraw@1.0.3/dist/dcraw.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/utif@3.1.0/UTIF.js"></script>
+
     <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js"
         integrity="sha384-IQsoLXl5PILFhosVNubq5LC7Qb9DXgDA9i+tQ8Zj3iwWAwPtgFTxbJ8NT4GN1R8p"
@@ -3557,9 +3607,9 @@
     <!-- script for جهة العمل و الجنسيات و المنطقة / المدينة dropdown autocomplete list -->
     <script>
         const nationalities = [{ "textAr": "\u0633\u0639\u0648\u062F\u064A", "textEn": "Saudi", "value": "1000000003", "naqlGCC": "2" }]
-        const cities = [{ "textAr": "\u0645\u0643\u0629 \u0627\u0644\u0645\u0643\u0631\u0645\u0629 - \u0645\u0643\u0629 \u0627\u0644\u0645\u0643\u0631\u0645\u0629"}]
+        const cities = [{ "textAr": "\u0645\u0643\u0629 \u0627\u0644\u0645\u0643\u0631\u0645\u0629 - \u0645\u0643\u0629 \u0627\u0644\u0645\u0643\u0631\u0645\u0629" }]
         const workPlaces = [{ "textAr": "\u0648\u0632\u0627\u0631\u0629 \u0627\u0644\u0627\u062A\u0635\u0627\u0644\u0627\u062A \u0648\u062A\u0642\u0646\u064A\u0629 \u0627\u0644\u0645\u0639\u0644\u0648\u0645\u0627\u062A", "textEn": "Ministry of Communications and Information Technology", "value": "1800000003" }]
-        const countries = [{ "textAr": "قطر", "textEn": "Qatar", "value": "1000000003" } , { "textAr": "لبنان", "textEn": "Lebanon", "value": "1000000004" },{ "textAr": "دول الخليج", "textEn": "Gulf Countries", "value": "1000000004" } , { "textAr": "الدول العربية", "textEn": "Arab Countries", "value": "1000000004" } , { "textAr": "جميع الدول", "textEn": "All Countries", "value": "1000000005" } ]
+        const countries = [{ "textAr": "قطر", "textEn": "Qatar", "value": "1000000003" }, { "textAr": "لبنان", "textEn": "Lebanon", "value": "1000000004" }, { "textAr": "دول الخليج", "textEn": "Gulf Countries", "value": "1000000004" }, { "textAr": "الدول العربية", "textEn": "Arab Countries", "value": "1000000004" }, { "textAr": "جميع الدول", "textEn": "All Countries", "value": "1000000005" }]
 
         const isArabic = "ar-EG" != "en-US";
         var listsIsTrueOrNotRenter = true;
@@ -3581,11 +3631,11 @@
             $('body').append($arrow);
             // 
             function detectDirection() {
-                    const bodyStyle = window.getComputedStyle(document.body);
-                    const htmlStyle = window.getComputedStyle(document.documentElement);
-                    if (bodyStyle.direction === 'rtl' || htmlStyle.direction === 'rtl' ||
-                        $('body').hasClass('rtl') || $('html').hasClass('rtl')) return 'rtl';
-                    return 'ltr';
+                const bodyStyle = window.getComputedStyle(document.body);
+                const htmlStyle = window.getComputedStyle(document.documentElement);
+                if (bodyStyle.direction === 'rtl' || htmlStyle.direction === 'rtl' ||
+                    $('body').hasClass('rtl') || $('html').hasClass('rtl')) return 'rtl';
+                return 'ltr';
             }
 
             const isRTL = detectDirection() === 'ltr';
@@ -3618,18 +3668,18 @@
                     const realWidth = autocompleteList[0].getBoundingClientRect().width;
                     autocompleteList.css('width', calculatedWidth + 'px');
                     const inputWidth = inputRect.width;
-        
+
                     let leftPosition;
                     if (isRTL) {
-                                leftPosition = inputRect.right - (inputWidth + realWidth);
-                               if (leftPosition < 10) leftPosition = 10;
-                            } else {
-                                leftPosition = inputRect.right;
-                                if (leftPosition < 10) leftPosition = 10;
-                                if (leftPosition + inputWidth > viewportWidth - 10) {
-                                    leftPosition = viewportWidth - inputWidth - 10;
-                                }
-                            }
+                        leftPosition = inputRect.right - (inputWidth + realWidth);
+                        if (leftPosition < 10) leftPosition = 10;
+                    } else {
+                        leftPosition = inputRect.right;
+                        if (leftPosition < 10) leftPosition = 10;
+                        if (leftPosition + inputWidth > viewportWidth - 10) {
+                            leftPosition = viewportWidth - inputWidth - 10;
+                        }
+                    }
 
                     const dataContainer = $input.closest('.form-card')[0] || document.body;
                     const containerRect = dataContainer.getBoundingClientRect();
@@ -3650,31 +3700,31 @@
                 const listRect = autocompleteList[0].getBoundingClientRect();
                 const inputRect = $input[0].getBoundingClientRect();
                 const inputMidY = inputRect.top + inputRect.height / 2;
-               let arrowStyle = {
-                        'position': 'fixed', 'z-index': '10001', 'display': 'block',
-                        'pointer-events': 'none', 'top': (inputMidY - 8) + 'px'
-                    };
+                let arrowStyle = {
+                    'position': 'fixed', 'z-index': '10001', 'display': 'block',
+                    'pointer-events': 'none', 'top': (inputMidY - 8) + 'px'
+                };
 
-                    if (isRTL) {
-                        arrowStyle['left'] = (listRect.right + 2) + 'px';
-                        arrowStyle['border-left'] = '8px solid #d3d3d3';
-                        arrowStyle['border-right'] = 'none';
-                    } else {
-                        arrowStyle['left'] = (listRect.left - 10) + 'px';
-                        arrowStyle['border-left'] = 'none';
-                        arrowStyle['border-right'] = '8px solid #d3d3d3';
-                    }
-                    arrowStyle['border-bottom'] = '8px solid transparent';
-                    arrowStyle['border-top'] = '8px solid transparent';
+                if (isRTL) {
+                    arrowStyle['left'] = (listRect.right + 2) + 'px';
+                    arrowStyle['border-left'] = '8px solid #d3d3d3';
+                    arrowStyle['border-right'] = 'none';
+                } else {
+                    arrowStyle['left'] = (listRect.left - 10) + 'px';
+                    arrowStyle['border-left'] = 'none';
+                    arrowStyle['border-right'] = '8px solid #d3d3d3';
+                }
+                arrowStyle['border-bottom'] = '8px solid transparent';
+                arrowStyle['border-top'] = '8px solid transparent';
 
-                    $arrow.css(arrowStyle);
+                $arrow.css(arrowStyle);
             }
-               
+
             $(".hidden-input-row").on("scroll.autocomplete_" + inputId, function () {
                 autocompleteList.empty().hide();
                 $arrow.hide();
             });
-            
+
             $input.on("input", function () {
                 const value = this.value.trim().toLowerCase();
                 autocompleteList.empty();
@@ -3808,7 +3858,7 @@
                 });
             }
         }
-        
+
         $(document).ready(function () {
             setupAutocomplete("Region-city-tenant", "autocomplete-Cities1", dataLists.Cities, "Region-city-tenant-error", "listsIsTrueOrNotRenter", true);
             setupAutocomplete("nationality-Renter", "autocomplete-Nationalities1", dataLists.Nationalities, "nationality-Renter-error", "listsIsTrueOrNotRenter", true);
@@ -3825,7 +3875,7 @@
             setupAutocomplete("country", "autocomplete-country", dataLists.Countries, "country-error", "listsIsTrueOrNotCountry", true);
         });
 
-    
+
     </script>
     <!-- فلتر السيارات -->
     <script>

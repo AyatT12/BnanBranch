@@ -15,11 +15,17 @@
     <link rel="stylesheet" href='https://cdnjs.cloudflare.com/ajax/libs/dripicons/2.0.0/webfont.min.css' />
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <link href="../../css/Pages_Style/style.css" rel="styleSheet">
+    <link href="../../css/Common_Style/video-help.css" rel="stylesheet">
+
       <!-- <link href="../../css/Pages_Style/English_style.css" rel="styleSheet"> -->
     
 </head>
 
 <body>
+    <button type="button" class="video-help-btn " id="openVideoBtn" data-bs-toggle="modal"
+        data-bs-target="#videoModal" title="شرح الشاشة بالفيديو" aria-label="شرح الشاشة بالفيديو">
+        <img src="https://system.ghyum.sa/CasSys/images/Video_icon.svg">
+    </button>
     <div id="content-wrapper">
         <header class="header">
             <div class="navbar-area">
@@ -46,21 +52,21 @@
                             style="font-size: 14px; width: 200px;" aria-labelledby="userDropdown">
                             <!-- item-->
                              <a class="dropdown-item notify-item" href="../Account/index.html" >
-                                <img src="../../images/common/Static/AccountNavIcon.svg"  />
+                                <img src="../../images/common/Static/NavBar/AccountNavIcon.svg"  />
                                 <span>حسابى</span>
                             </a>
                            <a class="dropdown-item notify-item" data-bs-toggle="modal" data-bs-target="#PassWordModal">
-                                <img src="../../images/common/Static/PasswordNavIcon.svg" />
+                                <img src="../../images/common/Static/NavBar/PasswordNavIcon.svg" />
                                 <span>تغيير كلمة السر</span>
                             </a>
                              <a class="dropdown-item notify-item" href="https://ayatt12.github.io/login_v2/Systems.html">
-                                <img src="../../images/common/Static/SystemsNavIcon.svg" />
+                                <img src="../../images/common/Static/NavBar/SystemsNavIcon.svg" />
                                 <span>الانظمة</span>
                             </a>
                             <hr class="dropdown-divider">
                             <!-- item-->
                             <a class="dropdown-item notify-item" href="https://ayatt12.github.io/login_v2/index.html">
-                                <img src="../../images/common/Static/LogoutNavIcon.svg" />
+                                <img src="../../images/common/Static/NavBar/LogoutNavIcon.svg" />
                                 <span>تسجيل الخروج</span>
                             </a>
                         </div>
@@ -202,26 +208,24 @@
                                         <fieldset class="w-100">
                                             <div class="form-card details-card">
                                                 <div class="row pt-2" style="flex-direction:row-reverse">
-                                                    <div class="col-sm-7 col-xl-4">
+                                                    <div class="col-auto col-lg-4">
                                                         <div class="row flex-row-reverse g-2">
                                                             <div class="col-auto ">رقم العهدة</div>
                                                             <div class="col-auto  personal-data"><p> 24-1304-4004106-000053</p></div>
                                                         </div>
                                                     </div>
-                                                    <div class="col-sm-auto col-xl-4">
+                                                    <div class="col-auto col-lg-4">
                                                         <div class="row flex-row-reverse g-2">
                                                             <div class="col-auto "><p> تاريخه </P></div>
                                                             <div class="col-auto  personal-data"><p>2024/02/02</P></div>
                                                         </div>
                                                     </div>
                                                 </div>
-                                                <div class="row  flex-row-reverse justify-content-between justify-content-md-start">
-                                                    <div class="col-md-12 col-xxl-4">
+                                                <div class="row  flex-row-reverse  justify-content-md-start">
+                                                    <div class="col-auto col-lg-4">
                                                         <div class="row flex-row-reverse g-2">
                                                             <div class="col-auto centered-input-label"><label for="selling-point-drop">نقطة البيع</label></div>
-                                                            <div class="col col-md-6 col-lg-4 col-xxl-9 personal-data">
-                                                                <div id="dropdown-container">
-                                                                    <div>
+                                                            <div class="col col-xxl-9 personal-data">
                                                                         <select class="form-select form-select-selling" id="selling-point-drop" name="selling-point" required>
                                                                             <option selected disabled> </option>
                                                                             <option value="1"> صندوق فرع الزهور</option>
@@ -230,16 +234,14 @@
                                                                         </select>
                                                                         <div class="row requird-field-row-last">
                                                                             <div class="invalid-feedback m-0" style="display: none;">الحقل مطلوب</div>
-                                                                        </div>
-                                                                    </div>
-                                                                </div>
+                                                                        </div>     
                                                             </div>
                                                         </div>
                                                     </div>
-                                                    <div class="col-auto  col-lg-3 col-xxl-8 Available-order">
-                                                        <div class="row flex-row-reverse g-2">
-                                                            <div class="col-auto ">
-                                                                <p class="mb-0"> <span class="Hidden-word">الرصيد</span> <span>المتاح</span></p>
+                                                    <div class="col-auto">
+                                                        <div class="row flex-row-reverse g-2 centered-input-label">
+                                                            <div class="col-auto">
+                                                                <p> <span class="Hidden-word">الرصيد</span> <span>المتاح</span></p>
                                                             </div>
                                                             <div class="col-auto personal-data">
                                                                 <p> 1,400.00 </p>
@@ -250,7 +252,7 @@
                                                         <textarea class="form-control textarea-inputs mx-1" id="FormControlTextarea2" maxlength="100" rows="1" name="driver-notes"></textarea>
                                                         <div class="col-auto px-0"><label for="FormControlTextarea2" class="mb-0">الملاحظات</label></div>
                                                     </div>
-                                                    <div class="col-auto col-lg-3 col-xxl-4 credit-order">
+                                                    <div class="col-auto col-lg-4 credit-order">
                                                         <div class="row flex-row-reverse g-2">
                                                             <div class="col-auto">
                                                                 <p class="mb-0"> <span class="Hidden-word">إجمالي</span> <span>الدائن</span></p>
@@ -260,7 +262,7 @@
                                                             </div>
                                                         </div>
                                                     </div>
-                                                    <div class="col-auto col-lg-3 col-xxl-4 debit-order">
+                                                    <div class="col-auto col-lg-4 debit-order">
                                                         <div class="row flex-row-reverse g-2">
                                                             <div class="col-auto ">
                                                                 <p class="mb-0"> <span class="Hidden-word">إجمالي</span> <span>المدين</span></p>
@@ -270,7 +272,7 @@
                                                             </div>
                                                         </div>
                                                     </div>
-                                                    <div class="col-auto col-lg-3  col-xxl-4 paid-order">
+                                                    <div class="col-auto col-lg-4  paid-order">
                                                         <div class="row flex-row-reverse g-2">
                                                             <div class="col-auto ">
                                                                 <p class="mb-0"> <span class="Hidden-word">إجمالي</span> <span>المسلم</span></p>
@@ -295,7 +297,7 @@
                                                             </thead>
                                                             <tbody>
                                                                 <tr>
-                                                                    <td class="Receipt_Col"> <a href="#"><img src="../../images/common/Static/Pdf.svg"alt="pdf file link"></a></td>
+                                                                    <td class="Receipt_Col"> <a href="#"><img src="../../images/common/Static/pdf_icons/Pdf.svg"alt="pdf file link"></a></td>
                                                                     <td class="Credit-debit-col">99,999.99</td>
                                                                     <td class="Credit-debit-col">99,999.99</td>
                                                                     <td class="firstTable-col not-in-tablet not-in-mobile">اميركن اكسبرس</td>
@@ -323,7 +325,7 @@
                                                                     </td>
                                                                 </tr>
                                                                 <tr>
-                                                                    <td> <a href="#"><img src="../../images/common/Static/Pdf.svg"
+                                                                    <td> <a href="#"><img src="../../images/common/Static/pdf_icons/Pdf.svg"
                                                                                 alt="pdf file link"></a></td>
                                                                     <td class="Credit-debit-col">99,999.99</td>
                                                                     <td class="Credit-debit-col">99,999.99</td>
@@ -367,7 +369,7 @@
                                                                     </td>
                                                                 </tr>
                                                                 <tr>
-                                                                    <td> <a href="#"><img src="../../images/common/Static/Pdf.svg"
+                                                                    <td> <a href="#"><img src="../../images/common/Static/pdf_icons/Pdf.svg"
                                                                                 alt="pdf file link"></a></td>
                                                                     <td class="Credit-debit-col">99,999.99</td>
                                                                     <td class="Credit-debit-col">99,999.99</td>
@@ -411,7 +413,7 @@
                                                                     </td>
                                                                 </tr>
                                                                 <tr>
-                                                                    <td> <a href="#"><img src="../../images/common/Static/Pdf.svg"
+                                                                    <td> <a href="#"><img src="../../images/common/Static/pdf_icons/Pdf.svg"
                                                                                 alt="pdf file link"></a></td>
                                                                     <td class="Credit-debit-col">99,999.99</td>
                                                                     <td class="Credit-debit-col">99,999.99</td>
@@ -455,7 +457,7 @@
                                                                     </td>
                                                                 </tr>
                                                                 <tr>
-                                                                    <td> <a href="#"><img src="../../images/common/Static/Pdf.svg"
+                                                                    <td> <a href="#"><img src="../../images/common/Static/pdf_icons/Pdf.svg"
                                                                                 alt="pdf file link"></a></td>
                                                                     <td class="Credit-debit-col">99,999.99</td>
                                                                     <td class="Credit-debit-col">99,999.99</td>
@@ -499,7 +501,7 @@
                                                                     </td>
                                                                 </tr>
                                                                  <tr>
-                                                                    <td> <a href="#"><img src="../../images/common/Static/Pdf.svg"
+                                                                    <td> <a href="#"><img src="../../images/common/Static/pdf_icons/Pdf.svg"
                                                                                 alt="pdf file link"></a></td>
                                                                     <td class="Credit-debit-col">99,999.99</td>
                                                                     <td class="Credit-debit-col">99,999.99</td>
@@ -543,7 +545,7 @@
                                                                     </td>
                                                                 </tr>
                                                                  <tr>
-                                                                    <td> <a href="#"><img src="../../images/common/Static/Pdf.svg"
+                                                                    <td> <a href="#"><img src="../../images/common/Static/pdf_icons/Pdf.svg"
                                                                                 alt="pdf file link"></a></td>
                                                                     <td class="Credit-debit-col">99,999.99</td>
                                                                     <td class="Credit-debit-col">99,999.99</td>
@@ -587,7 +589,7 @@
                                                                     </td>
                                                                 </tr>
                                                                  <tr>
-                                                                    <td> <a href="#"><img src="../../images/common/Static/Pdf.svg"
+                                                                    <td> <a href="#"><img src="../../images/common/Static/pdf_icons/Pdf.svg"
                                                                                 alt="pdf file link"></a></td>
                                                                     <td class="Credit-debit-col">99,999.99</td>
                                                                     <td class="Credit-debit-col">99,999.99</td>
@@ -631,7 +633,7 @@
                                                                     </td>
                                                                 </tr>
                                                                  <tr>
-                                                                    <td> <a href="#"><img src="../../images/common/Static/Pdf.svg"
+                                                                    <td> <a href="#"><img src="../../images/common/Static/pdf_icons/Pdf.svg"
                                                                                 alt="pdf file link"></a></td>
                                                                     <td class="Credit-debit-col">99,999.99</td>
                                                                     <td class="Credit-debit-col">99,999.99</td>
@@ -675,7 +677,7 @@
                                                                     </td>
                                                                 </tr>
                                                                  <tr>
-                                                                    <td> <a href="#"><img src="../../images/common/Static/Pdf.svg"
+                                                                    <td> <a href="#"><img src="../../images/common/Static/pdf_icons/Pdf.svg"
                                                                                 alt="pdf file link"></a></td>
                                                                     <td class="Credit-debit-col">99,999.99</td>
                                                                     <td class="Credit-debit-col">99,999.99</td>
@@ -719,7 +721,7 @@
                                                                     </td>
                                                                 </tr>
                                                                  <tr>
-                                                                    <td> <a href="#"><img src="../../images/common/Static/Pdf.svg"
+                                                                    <td> <a href="#"><img src="../../images/common/Static/pdf_icons/Pdf.svg"
                                                                                 alt="pdf file link"></a></td>
                                                                     <td class="Credit-debit-col">99,999.99</td>
                                                                     <td class="Credit-debit-col">99,999.99</td>
@@ -763,7 +765,7 @@
                                                                     </td>
                                                                 </tr>
                                                                  <tr>
-                                                                    <td> <a href="#"><img src="../../images/common/Static/Pdf.svg"
+                                                                    <td> <a href="#"><img src="../../images/common/Static/pdf_icons/Pdf.svg"
                                                                                 alt="pdf file link"></a></td>
                                                                     <td class="Credit-debit-col">99,999.99</td>
                                                                     <td class="Credit-debit-col">99,999.99</td>
@@ -807,7 +809,7 @@
                                                                     </td>
                                                                 </tr>
                                                                  <tr>
-                                                                    <td> <a href="#"><img src="../../images/common/Static/Pdf.svg"
+                                                                    <td> <a href="#"><img src="../../images/common/Static/pdf_icons/Pdf.svg"
                                                                                 alt="pdf file link"></a></td>
                                                                     <td class="Credit-debit-col">99,999.99</td>
                                                                     <td class="Credit-debit-col">99,999.99</td>
@@ -851,7 +853,7 @@
                                                                     </td>
                                                                 </tr>
                                                                  <tr>
-                                                                    <td> <a href="#"><img src="../../images/common/Static/Pdf.svg"
+                                                                    <td> <a href="#"><img src="../../images/common/Static/pdf_icons/Pdf.svg"
                                                                                 alt="pdf file link"></a></td>
                                                                     <td class="Credit-debit-col">99,999.99</td>
                                                                     <td class="Credit-debit-col">99,999.99</td>
@@ -895,7 +897,7 @@
                                                                     </td>
                                                                 </tr>
                                                                  <tr>
-                                                                    <td> <a href="#"><img src="../../images/common/Static/Pdf.svg"
+                                                                    <td> <a href="#"><img src="../../images/common/Static/pdf_icons/Pdf.svg"
                                                                                 alt="pdf file link"></a></td>
                                                                     <td class="Credit-debit-col">99,999.99</td>
                                                                     <td class="Credit-debit-col">99,999.99</td>

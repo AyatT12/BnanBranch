@@ -19,6 +19,8 @@
     <link href="../../css/Pages_Style/style.css" rel="styleSheet">
     <link href="../../css/Pages_Style/loader.css" rel="styleSheet">
     <link rel="stylesheet" href='https://cdnjs.cloudflare.com/ajax/libs/dripicons/2.0.0/webfont.min.css' />
+        <link href="../../css/Common_Style/video-help.css" rel="stylesheet">
+
     <!-- <link href="../../css/Pages_Style/English_style.css" rel="styleSheet"> -->
 
     <style>
@@ -32,6 +34,11 @@
 </head>
 
 <body>
+     <button type="button" class="video-help-btn " id="openVideoBtn" data-bs-toggle="modal"
+        data-bs-target="#videoModal" title="شرح الشاشة بالفيديو" aria-label="شرح الشاشة بالفيديو">
+        <img src="https://system.ghyum.sa/CasSys/images/Video_icon.svg">
+    </button>
+
     <!-- Content Wrapper -->
     <div id="content-wrapper">
          <header class="header">
@@ -59,21 +66,21 @@
                             style="font-size: 14px; width: 200px;" aria-labelledby="userDropdown">
                             <!-- item-->
                              <a class="dropdown-item notify-item" href="../Account/index.html" >
-                                <img src="../../images/common/Static/AccountNavIcon.svg"  />
+                                <img src="../../images/common/Static/NavBar/AccountNavIcon.svg"  />
                                 <span>حسابى</span>
                             </a>
                            <a class="dropdown-item notify-item" data-bs-toggle="modal" data-bs-target="#PassWordModal">
-                                <img src="../../images/common/Static/PasswordNavIcon.svg" />
+                                <img src="../../images/common/Static/NavBar/PasswordNavIcon.svg" />
                                 <span>تغيير كلمة السر</span>
                             </a>
                              <a class="dropdown-item notify-item" href="https://ayatt12.github.io/login_v2/Systems.html">
-                                <img src="../../images/common/Static/SystemsNavIcon.svg" />
+                                <img src="../../images/common/Static/NavBar/SystemsNavIcon.svg" />
                                 <span>الانظمة</span>
                             </a>
                             <hr class="dropdown-divider">
                             <!-- item-->
                             <a class="dropdown-item notify-item" href="https://ayatt12.github.io/login_v2/index.html">
-                                <img src="../../images/common/Static/LogoutNavIcon.svg" />
+                                <img src="../../images/common/Static/NavBar/LogoutNavIcon.svg" />
                                 <span>تسجيل الخروج</span>
                             </a>
                         </div>
@@ -185,7 +192,7 @@
                         </div>
                     </div>
                     <a href="#">
-                        <img class="extra-small-mobile Logo " src="../../images/common/Demo/DefualtCompany Logo.png">
+                        <img class="extra-small-mobile Logo " src="../../images/common/Demo/logo.svg">
                     </a>
                 </div>
             </nav>
@@ -332,12 +339,13 @@
                                                                         <div class="row flex-nowrap">
                                                                             <div class="col">
                                                                                 <p> أسيل عبدالودود عامر المعمر </p>
-                                                                                <p class="Tenant-id">901308085787929</p>
+                                                                                <p class="Tenant-id d-flex justify-content-end align-items-center gap-1">
+                                                                                    <span style="white-space: nowrap;">قطاع حكومي</span>
+                                                                                    <span>/</span>
+                                                                                    <span>9055767867886787</span>
+                                                                                </p>
                                                                             </div>
-
                                                                         </div>
-
-
                                                                     </td>
                                                                     <td>
 

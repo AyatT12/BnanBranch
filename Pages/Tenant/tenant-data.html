@@ -17,6 +17,8 @@
     <link href="../../css/Pages_Style/style.css" rel="styleSheet">
     <link href="../../css/Pages_Style/loader.css" rel="styleSheet">
     <link rel="stylesheet" href='https://cdnjs.cloudflare.com/ajax/libs/dripicons/2.0.0/webfont.min.css' />
+
+    <link href="../../css/Common_Style/video-help.css" rel="stylesheet">
     <!-- <link href="../../css/Pages_Style/English_style.css" rel="styleSheet"> -->
     <style>
         @media(max-width:500px) {
@@ -29,6 +31,11 @@
 </head>
 
 <body>
+    <button type="button" class="video-help-btn " id="openVideoBtn" data-bs-toggle="modal"
+        data-bs-target="#videoModal" title="شرح الشاشة بالفيديو" aria-label="شرح الشاشة بالفيديو">
+        <img src="https://system.ghyum.sa/CasSys/images/Video_icon.svg">
+    </button>
+
     <!-- Content Wrapper -->
     <div id="content-wrapper">
           <header class="header">
@@ -56,21 +63,21 @@
                             style="font-size: 14px; width: 200px;" aria-labelledby="userDropdown">
                             <!-- item-->
                              <a class="dropdown-item notify-item" href="../Account/index.html" >
-                                <img src="../../images/common/Static/AccountNavIcon.svg"  />
+                                <img src="../../images/common/Static/NavBar/AccountNavIcon.svg"  />
                                 <span>حسابى</span>
                             </a>
                            <a class="dropdown-item notify-item" data-bs-toggle="modal" data-bs-target="#PassWordModal">
-                                <img src="../../images/common/Static/PasswordNavIcon.svg" />
+                                <img src="../../images/common/Static/NavBar/PasswordNavIcon.svg" />
                                 <span>تغيير كلمة السر</span>
                             </a>
                              <a class="dropdown-item notify-item" href="https://ayatt12.github.io/login_v2/Systems.html">
-                                <img src="../../images/common/Static/SystemsNavIcon.svg" />
+                                <img src="../../images/common/Static/NavBar/SystemsNavIcon.svg" />
                                 <span>الانظمة</span>
                             </a>
                             <hr class="dropdown-divider">
                             <!-- item-->
                             <a class="dropdown-item notify-item" href="https://ayatt12.github.io/login_v2/index.html">
-                                <img src="../../images/common/Static/LogoutNavIcon.svg" />
+                                <img src="../../images/common/Static/NavBar/LogoutNavIcon.svg" />
                                 <span>تسجيل الخروج</span>
                             </a>
                         </div>
@@ -188,7 +195,6 @@
             </nav>
         </div>
         </header>
-        
         <main class="container-fluid">
                <div class="row justify-content-center w-100 h-100" style="flex: 1;">
                     <div class="col-xl-10 text-center h-100">
@@ -314,12 +320,12 @@
                                                                     <tr>
                                                                         <td class="text-center Receipt_Col">
                                                                             <a href="#">
-                                                                                <img src="../../images/common/Static/contract.svg"
+                                                                                <img src="../../images/common/Static/pdf_icons/contract.svg"
                                                                                     class="pdf-Tableicons"
                                                                                     alt="pdf file link icon"></a>
                                                                         </td>
                                                                         <td class="text-center Receipt_Col">
-                                                                            <a href="#"><img src="../../images/common/Static/Invoice.svg"
+                                                                            <a href="#"><img src="../../images/common/Static/pdf_icons/Invoice.svg"
                                                                                     class="pdf-Tableicons"
                                                                                     alt="pdf file link icon"></a>
                                                                         </td>
@@ -380,12 +386,12 @@
                                                                     <tr>
 
                                                                         <td class="text-center">
-                                                                            <a href="#"><img src="../../images/common/Static/contract.svg"
+                                                                            <a href="#"><img src="../../images/common/Static/pdf_icons/contract.svg"
                                                                                     class="pdf-Tableicons"
                                                                                     alt="pdf file link icon"></a>
                                                                         </td>
                                                                         <td class="text-center">
-                                                                            <a href="#"><img src="../../images/common/Static/Invoice.svg"
+                                                                            <a href="#"><img src="../../images/common/Static/pdf_icons/Invoice.svg"
                                                                                     class="pdf-Tableicons"
                                                                                     alt="pdf file link icon"></a>
                                                                         </td>
@@ -432,12 +438,12 @@
                                                                     </tr>
                                                                     <tr>
                                                                         <td class="text-center">
-                                                                            <a href="#"><img src="../../images/common/Static/contract.svg"
+                                                                            <a href="#"><img src="../../images/common/Static/pdf_icons/contract.svg"
                                                                                     class="pdf-Tableicons"
                                                                                     alt="pdf file link icon"></a>
                                                                         </td>
                                                                         <td class="text-center">
-                                                                            <a href="#"><img src="../../images/common/Static/Invoice.svg"
+                                                                            <a href="#"><img src="../../images/common/Static/pdf_icons/Invoice.svg"
                                                                                     class="pdf-Tableicons"
                                                                                     alt="pdf file link icon"></a>
                                                                         </td>
@@ -494,12 +500,12 @@
                                                                     </tr>
                                                                      <tr>
                                                                         <td class="text-center">
-                                                                            <a href="#"><img src="../../images/common/Static/contract.svg"
+                                                                            <a href="#"><img src="../../images/common/Static/pdf_icons/contract.svg"
                                                                                     class="pdf-Tableicons"
                                                                                     alt="pdf file link icon"></a>
                                                                         </td>
                                                                         <td class="text-center">
-                                                                            <a href="#"><img src="../../images/common/Static/Invoice.svg"
+                                                                            <a href="#"><img src="../../images/common/Static/pdf_icons/Invoice.svg"
                                                                                     class="pdf-Tableicons"
                                                                                     alt="pdf file link icon"></a>
                                                                         </td>
@@ -556,12 +562,12 @@
                                                                     </tr>
                                                                      <tr>
                                                                         <td class="text-center">
-                                                                            <a href="#"><img src="../../images/common/Static/contract.svg"
+                                                                            <a href="#"><img src="../../images/common/Static/pdf_icons/contract.svg"
                                                                                     class="pdf-Tableicons"
                                                                                     alt="pdf file link icon"></a>
                                                                         </td>
                                                                         <td class="text-center">
-                                                                            <a href="#"><img src="../../images/common/Static/Invoice.svg"
+                                                                            <a href="#"><img src="../../images/common/Static/pdf_icons/Invoice.svg"
                                                                                     class="pdf-Tableicons"
                                                                                     alt="pdf file link icon"></a>
                                                                         </td>
@@ -618,12 +624,12 @@
                                                                     </tr>
                                                                      <tr>
                                                                         <td class="text-center">
-                                                                            <a href="#"><img src="../../images/common/Static/contract.svg"
+                                                                            <a href="#"><img src="../../images/common/Static/pdf_icons/contract.svg"
                                                                                     class="pdf-Tableicons"
                                                                                     alt="pdf file link icon"></a>
                                                                         </td>
                                                                         <td class="text-center">
-                                                                            <a href="#"><img src="../../images/common/Static/Invoice.svg"
+                                                                            <a href="#"><img src="../../images/common/Static/pdf_icons/Invoice.svg"
                                                                                     class="pdf-Tableicons"
                                                                                     alt="pdf file link icon"></a>
                                                                         </td>
@@ -680,12 +686,12 @@
                                                                     </tr>
                                                                      <tr>
                                                                         <td class="text-center">
-                                                                            <a href="#"><img src="../../images/common/Static/contract.svg"
+                                                                            <a href="#"><img src="../../images/common/Static/pdf_icons/contract.svg"
                                                                                     class="pdf-Tableicons"
                                                                                     alt="pdf file link icon"></a>
                                                                         </td>
                                                                         <td class="text-center">
-                                                                            <a href="#"><img src="../../images/common/Static/Invoice.svg"
+                                                                            <a href="#"><img src="../../images/common/Static/pdf_icons/Invoice.svg"
                                                                                     class="pdf-Tableicons"
                                                                                     alt="pdf file link icon"></a>
                                                                         </td>
@@ -742,12 +748,12 @@
                                                                     </tr>
                                                                      <tr>
                                                                         <td class="text-center">
-                                                                            <a href="#"><img src="../../images/common/Static/contract.svg"
+                                                                            <a href="#"><img src="../../images/common/Static/pdf_icons/contract.svg"
                                                                                     class="pdf-Tableicons"
                                                                                     alt="pdf file link icon"></a>
                                                                         </td>
                                                                         <td class="text-center">
-                                                                            <a href="#"><img src="../../images/common/Static/Invoice.svg"
+                                                                            <a href="#"><img src="../../images/common/Static/pdf_icons/Invoice.svg"
                                                                                     class="pdf-Tableicons"
                                                                                     alt="pdf file link icon"></a>
                                                                         </td>
@@ -804,12 +810,12 @@
                                                                     </tr>
                                                                      <tr>
                                                                         <td class="text-center">
-                                                                            <a href="#"><img src="../../images/common/Static/contract.svg"
+                                                                            <a href="#"><img src="../../images/common/Static/pdf_icons/contract.svg"
                                                                                     class="pdf-Tableicons"
                                                                                     alt="pdf file link icon"></a>
                                                                         </td>
                                                                         <td class="text-center">
-                                                                            <a href="#"><img src="../../images/common/Static/Invoice.svg"
+                                                                            <a href="#"><img src="../../images/common/Static/pdf_icons/Invoice.svg"
                                                                                     class="pdf-Tableicons"
                                                                                     alt="pdf file link icon"></a>
                                                                         </td>
@@ -866,12 +872,12 @@
                                                                     </tr>
                                                                      <tr>
                                                                         <td class="text-center">
-                                                                            <a href="#"><img src="../../images/common/Static/contract.svg"
+                                                                            <a href="#"><img src="../../images/common/Static/pdf_icons/contract.svg"
                                                                                     class="pdf-Tableicons"
                                                                                     alt="pdf file link icon"></a>
                                                                         </td>
                                                                         <td class="text-center">
-                                                                            <a href="#"><img src="../../images/common/Static/Invoice.svg"
+                                                                            <a href="#"><img src="../../images/common/Static/pdf_icons/Invoice.svg"
                                                                                     class="pdf-Tableicons"
                                                                                     alt="pdf file link icon"></a>
                                                                         </td>
@@ -928,12 +934,12 @@
                                                                     </tr>
                                                                      <tr>
                                                                         <td class="text-center">
-                                                                            <a href="#"><img src="../../images/common/Static/contract.svg"
+                                                                            <a href="#"><img src="../../images/common/Static/pdf_icons/contract.svg"
                                                                                     class="pdf-Tableicons"
                                                                                     alt="pdf file link icon"></a>
                                                                         </td>
                                                                         <td class="text-center">
-                                                                            <a href="#"><img src="../../images/common/Static/Invoice.svg"
+                                                                            <a href="#"><img src="../../images/common/Static/pdf_icons/Invoice.svg"
                                                                                     class="pdf-Tableicons"
                                                                                     alt="pdf file link icon"></a>
                                                                         </td>
@@ -990,12 +996,12 @@
                                                                     </tr>
                                                                      <tr>
                                                                         <td class="text-center">
-                                                                            <a href="#"><img src="../../images/common/Static/contract.svg"
+                                                                            <a href="#"><img src="../../images/common/Static/pdf_icons/contract.svg"
                                                                                     class="pdf-Tableicons"
                                                                                     alt="pdf file link icon"></a>
                                                                         </td>
                                                                         <td class="text-center">
-                                                                            <a href="#"><img src="../../images/common/Static/Invoice.svg"
+                                                                            <a href="#"><img src="../../images/common/Static/pdf_icons/Invoice.svg"
                                                                                     class="pdf-Tableicons"
                                                                                     alt="pdf file link icon"></a>
                                                                         </td>
@@ -1052,12 +1058,12 @@
                                                                     </tr>
                                                                      <tr>
                                                                         <td class="text-center">
-                                                                            <a href="#"><img src="../../images/common/Static/contract.svg"
+                                                                            <a href="#"><img src="../../images/common/Static/pdf_icons/contract.svg"
                                                                                     class="pdf-Tableicons"
                                                                                     alt="pdf file link icon"></a>
                                                                         </td>
                                                                         <td class="text-center">
-                                                                            <a href="#"><img src="../../images/common/Static/Invoice.svg"
+                                                                            <a href="#"><img src="../../images/common/Static/pdf_icons/Invoice.svg"
                                                                                     class="pdf-Tableicons"
                                                                                     alt="pdf file link icon"></a>
                                                                         </td>
@@ -1114,12 +1120,12 @@
                                                                     </tr>
                                                                      <tr>
                                                                         <td class="text-center">
-                                                                            <a href="#"><img src="../../images/common/Static/contract.svg"
+                                                                            <a href="#"><img src="../../images/common/Static/pdf_icons/contract.svg"
                                                                                     class="pdf-Tableicons"
                                                                                     alt="pdf file link icon"></a>
                                                                         </td>
                                                                         <td class="text-center">
-                                                                            <a href="#"><img src="../../images/common/Static/Invoice.svg"
+                                                                            <a href="#"><img src="../../images/common/Static/pdf_icons/Invoice.svg"
                                                                                     class="pdf-Tableicons"
                                                                                     alt="pdf file link icon"></a>
                                                                         </td>
@@ -1176,12 +1182,12 @@
                                                                     </tr>
                                                                      <tr>
                                                                         <td class="text-center">
-                                                                            <a href="#"><img src="../../images/common/Static/contract.svg"
+                                                                            <a href="#"><img src="../../images/common/Static/pdf_icons/contract.svg"
                                                                                     class="pdf-Tableicons"
                                                                                     alt="pdf file link icon"></a>
                                                                         </td>
                                                                         <td class="text-center">
-                                                                            <a href="#"><img src="../../images/common/Static/Invoice.svg"
+                                                                            <a href="#"><img src="../../images/common/Static/pdf_icons/Invoice.svg"
                                                                                     class="pdf-Tableicons"
                                                                                     alt="pdf file link icon"></a>
                                                                         </td>

@@ -1,0 +1,380 @@
+Ar style :(edit this style)
+
+.inputs-style,
+.select-style {
+    border: 2px solid #faa64d;
+    border-radius: 8px;
+    font-size: .875rem;
+    text-align: right;
+
+}
+ 
+==================================
+En style : (edit this style)
+
+.inputs-style {
+    direction: ltr;
+    text-align: start;
+}
+
+==================================
+html : 
+فقط تم تعديل اول سطرين في الفيلدست
+  <div class="row flex-row-reverse">
+                                                        <div class="col-md-6 col-lg-4">
+                                                            <div class="row flex-row-reverse align-items-start gx-2">
+                                                                <div class="col-auto centered-input-label">
+                                                                    <label id="days-number" for="days-number-input"> عدد الأيام</label>
+                                                                </div>
+                                                                <div class="col-auto DaysNoFixPaddin">
+                                                                    <input type="tel" class="form-control1 form-control"
+                                                                        id="days-number-input" name="days-number"
+                                                                        autocomplete="off">
+                                                                    <div class="row requird-field-row-last">
+                                                                        <span class="requird-field">الحقل مطلوب</span>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="col-md-6 col-lg-4 External-delegation-col centered-input-label">
+                                                            <div class="form-check Driver-checks mb-3">
+                                                                <label class="form-check-label" for="External-delegation-checkbox"> تفويض
+                                                                    الخارجي</label>
+                                                                <input class="External-delegation-input form-check-input" type="checkbox" name='External-delegation-checkbox'
+                                                                    value="checked" id="External-delegation-checkbox">
+                                                            </div>
+                                                        </div>
+                                                        <div class="col-md-6 col-lg-4" id="External-delegation-container">
+                                                            <div class="row flex-row-reverse align-items-start gx-2">
+                                                                <div class="col-auto centered-input-label">
+                                                                    <label for="country">الدولة</label>
+                                                                </div>
+                                                                <div class="col col-md-7 DaysNoFixPaddin">
+                                                                    <input type="text" class="form-control inputs-style" id="country" name="country" autocomplete="off">
+                                                                    <div id="autocomplete-country" class="autocomplete-items"></div>
+                                                                    <div class="row requird-field-row-last">
+                                                                        <span class="requird-field">الحقل مطلوب</span>
+                                                                    </div>
+                                                                </div>
+                                                        
+                                                            </div>
+                                                        </div>  
+                                                    </div>
+                                                     <div class="row flex-row-reverse">
+                                                        <div class="col-md-6 col-lg-4">
+                                                            <div class="row flex-row-reverse align-items-start gx-2">
+                                                                <div class="col-auto centered-input-label"><label
+                                                                        id="Renting-policy"> سياسة التأجير</label></div>
+                                                                <div class="col-md-7 personal-data">
+                                                                    <div class="offset">
+                                                                        <select class="form-select select-style"
+                                                                            id="Renting-policy-dropdown"
+                                                                            name="Renting-policy-dropdown">
+                                                                            <option selected disabled> </option>
+                                                                            <option value=""> دفع القيمة مقدم</option>
+                                                                            <option value=""> دفع كامل القيمة الفعلية
+                                                                            </option>
+                                                                            <option value=""> دفع القيمة لاحقا </option>
+                                                                        </select>
+                                                                    </div>
+                                                                    <div class="row requird-field-row-last">
+                                                                        <span class="requird-field">الحقل مطلوب</span>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="col-md-6 col-lg-4">
+                                                            <div class="row flex-row-reverse align-items-start gx-2">
+                                                                <div class="col-auto centered-input-label">
+                                                                    <label for="Receiving-branch"> فرع التسليم </label>
+                                                                </div>
+                                                                <div class="col-md-7 personal-data">
+                                                                    <select class="form-select select-style"
+                                                                        id="Receiving-branch-dropdown"
+                                                                        name="Receiving-branch-dropdown">
+                                                                        <option selected disabled></option>
+                                                                        <option value="">جعرانة </option>
+                                                                        <option value="">الصريف</option>
+                                                                        <option value="">الوشحاء</option>
+                                                                    </select>
+                                                                    <div class="row requird-field-row-last">
+                                                                        <span class="requird-field">الحقل
+                                                                            مطلوب</span>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                     </div>
+
+
+==================================================
+js : اضافة قائمة الدول الى الاسكربت 
+<script>
+        const nationalities = [{ "textAr": "\u0633\u0639\u0648\u062F\u064A", "textEn": "Saudi", "value": "1000000003", "naqlGCC": "2" }]
+        const cities = [{ "textAr": "\u0645\u0643\u0629 \u0627\u0644\u0645\u0643\u0631\u0645\u0629 - \u0645\u0643\u0629 \u0627\u0644\u0645\u0643\u0631\u0645\u0629"}]
+        const workPlaces = [{ "textAr": "\u0648\u0632\u0627\u0631\u0629 \u0627\u0644\u0627\u062A\u0635\u0627\u0644\u0627\u062A \u0648\u062A\u0642\u0646\u064A\u0629 \u0627\u0644\u0645\u0639\u0644\u0648\u0645\u0627\u062A", "textEn": "Ministry of Communications and Information Technology", "value": "1800000003" }]
+        const countries = [{ "textAr": "قطر", "textEn": "Qatar", "value": "1000000003" } , { "textAr": "لبنان", "textEn": "Lebanon", "value": "1000000004" },{ "textAr": "دول الخليج", "textEn": "Gulf Countries", "value": "1000000004" } , { "textAr": "الدول العربية", "textEn": "Arab Countries", "value": "1000000004" } , { "textAr": "جميع الدول", "textEn": "All Countries", "value": "1000000005" } ]
+
+        const isArabic = "ar-EG" != "en-US";
+        var listsIsTrueOrNotRenter = true;
+        var listsIsTrueOrNotDriver = true;
+        var listsIsTrueOrNotAddDriver = true;
+
+        var dataLists = {
+            Cities: cities,
+            Nationalities: nationalities,
+            WorkPlace: workPlaces,
+            Countries: countries
+        };
+
+        function setupAutocomplete(inputId, list, dataList, errorElementId, listsIsTrueOrNot, validate) {
+            const $input = $("#" + inputId);
+            const autocompleteList = $("#" + list);
+
+            const $arrow = $('<div class="autocomplete-arrow"></div>');
+            $('body').append($arrow);
+            // 
+            function detectDirection() {
+                    const bodyStyle = window.getComputedStyle(document.body);
+                    const htmlStyle = window.getComputedStyle(document.documentElement);
+                    if (bodyStyle.direction === 'rtl' || htmlStyle.direction === 'rtl' ||
+                        $('body').hasClass('rtl') || $('html').hasClass('rtl')) return 'rtl';
+                    return 'ltr';
+            }
+
+            const isRTL = detectDirection() === 'ltr';
+            // 
+            function getMaxItemWidth(items) {
+                let maxWidth = 200;
+                const tempDiv = $('<div>').css({
+                    'position': 'absolute', 'visibility': 'hidden',
+                    'white-space': 'nowrap', 'font-size': '1rem',
+                    'font-family': 'inherit', 'padding': '8px 12px'
+                }).appendTo('body');
+                items.forEach(item => {
+                    tempDiv.text(item);
+                    const width = tempDiv.outerWidth();
+                    if (width > maxWidth) maxWidth = width;
+                });
+                tempDiv.remove();
+                const isMobile = window.innerWidth < 768;
+                let finalWidth = maxWidth + 30;
+                if (isMobile) finalWidth = Math.min(Math.max(finalWidth, 150), 250);
+                return finalWidth;
+            }
+
+            function updateAutocompletePosition() {
+                if (autocompleteList.is(":visible")) {
+                    const inputRect = $input[0].getBoundingClientRect();
+                    const viewportWidth = window.innerWidth;
+                    const visibleItems = autocompleteList.find('div').toArray().map(div => div.textContent);
+                    const calculatedWidth = getMaxItemWidth(visibleItems);
+                    autocompleteList.css('width', calculatedWidth + 'px');
+
+                      let leftPosition;
+                        if (isRTL) {
+                            leftPosition = inputRect.left - (calculatedWidth - 230);
+                            if (leftPosition < 10) leftPosition = 10;
+                        } else {
+                            leftPosition = inputRect.right - (calculatedWidth - 230);
+                            if (leftPosition + calculatedWidth > viewportWidth - 10) {
+                                leftPosition = viewportWidth - calculatedWidth - 10;
+                            }
+                        }
+
+                    const dataContainer = $input.closest('.form-card')[0] || document.body;
+                    const containerRect = dataContainer.getBoundingClientRect();
+
+                    autocompleteList.css({
+                        'position': 'fixed',
+                        'top': containerRect.top + 'px',
+                        'left': leftPosition + 'px',
+                        'height': (containerRect.bottom - containerRect.top) + 'px',
+                        'max-height': (containerRect.bottom - containerRect.top) + 'px',
+                        'overflow-y': 'auto'
+                    });
+                    updateArrowPosition();
+                }
+            }
+
+            function updateArrowPosition() {
+                const listRect = autocompleteList[0].getBoundingClientRect();
+                const inputRect = $input[0].getBoundingClientRect();
+                const inputMidY = inputRect.top + inputRect.height / 2;
+               let arrowStyle = {
+                        'position': 'fixed', 'z-index': '10001', 'display': 'block',
+                        'pointer-events': 'none', 'top': (inputMidY - 8) + 'px'
+                    };
+
+                    if (isRTL) {
+                        arrowStyle['left'] = (listRect.right + 2) + 'px';
+                        arrowStyle['border-left'] = '8px solid #d3d3d3';
+                        arrowStyle['border-right'] = 'none';
+                    } else {
+                        arrowStyle['left'] = (listRect.left - 10) + 'px';
+                        arrowStyle['border-left'] = 'none';
+                        arrowStyle['border-right'] = '8px solid #d3d3d3';
+                    }
+                    arrowStyle['border-bottom'] = '8px solid transparent';
+                    arrowStyle['border-top'] = '8px solid transparent';
+
+                    $arrow.css(arrowStyle);
+            }
+               
+            $(".hidden-input-row").on("scroll.autocomplete_" + inputId, function () {
+                autocompleteList.empty().hide();
+                $arrow.hide();
+            });
+            
+            $input.on("input", function () {
+                const value = this.value.trim().toLowerCase();
+                autocompleteList.empty();
+
+                if (validate) {
+                    $("#" + inputId + "-code").val('');
+                    $("#" + errorElementId).text('');
+                } else {
+                    $("#" + errorElementId).text("");
+                    window[listsIsTrueOrNot] = true;
+                }
+
+                if (value === "") {
+                    dataList.forEach(item => {
+                        const textToDisplay = isArabic ? item.textAr : item.textEn;
+                        autocompleteList.append(`<div data-value="${item.value}">${textToDisplay}</div>`);
+                    });
+                    autocompleteList.show();
+                    setTimeout(() => {
+                        updateAutocompletePosition();
+                        autocompleteList.find('div').first().addClass('active');
+                    }, 10);
+                    return;
+                }
+
+                let matchesFound = false;
+                dataList.forEach(item => {
+                    const textToDisplay = isArabic ? item.textAr : item.textEn;
+                    const textToShowOtherLang = isArabic ? item.textEn : item.textAr;
+                    if (textToDisplay.toLowerCase().includes(value)) {
+                        autocompleteList.append(
+                            `<div data-value="${item.value}" data-other-lang="${textToShowOtherLang}">${textToDisplay}</div>`
+                        );
+                        matchesFound = true;
+                    }
+                });
+
+                if (matchesFound) {
+                    autocompleteList.show();
+                    setTimeout(() => {
+                        updateAutocompletePosition();
+                        autocompleteList.find('div').first().addClass('active');
+                    }, 10);
+                } else {
+                    autocompleteList.hide();
+                    $arrow.hide();
+                }
+            });
+
+            $(document).on("click", "#" + list + " div", function () {
+                const selectedText = $(this).text();
+                const selectedValue = $(this).data("value");
+                const otherLangText = $(this).data("other-lang");
+
+                $input.val(selectedText);
+                $("#" + inputId + "-code").val(selectedValue);
+                $input.attr('data-other-lang', otherLangText);
+
+                const matchedItem = dataList.find(item =>
+                    item.textAr === selectedText || item.textEn === selectedText
+                );
+
+                if (validate) {
+                    if (matchedItem) {
+                        $("#" + inputId + "-code").val(matchedItem.value);
+                        $("#" + errorElementId).text('');
+                        window[listsIsTrueOrNot] = true;
+                    } else {
+                        $("#" + errorElementId).text("الحقل مطلوب");
+                        $("#" + inputId + "-code").val("");
+                        window[listsIsTrueOrNot] = false;
+                    }
+                }
+
+                autocompleteList.empty().hide();
+                $arrow.hide();
+                $input.focus();
+            });
+
+            $(document).on("click", function (e) {
+                if (!$(e.target).closest("#" + list + ", #" + inputId).length) {
+                    autocompleteList.empty().hide();
+                    $arrow.hide();
+                }
+            });
+
+            if (validate) {
+                $input.on("blur keypress", function (e) {
+                    if (e.type === "blur" || (e.type === "keypress" && e.which === 13)) {
+                        const inputValue = $(this).val().trim().toLowerCase();
+
+                        const matchedItem = dataList.find(item =>
+                            (item.textAr && item.textAr.toLowerCase() === inputValue) ||
+                            (item.textEn && item.textEn.toLowerCase() === inputValue)
+                        );
+
+                        if (matchedItem) {
+                            const selectedText = isArabic ? matchedItem.textAr : matchedItem.textEn;
+                            const otherLangText = isArabic ? matchedItem.textEn : matchedItem.textAr;
+                            $(this).val(selectedText);
+                            $("#" + inputId + "-code").val(matchedItem.value);
+                            $(this).attr('data-other-lang', otherLangText);
+                            $("#" + errorElementId).text('');
+                            window[listsIsTrueOrNot] = true;
+                        } else {
+                            if ($(this).val().trim() !== "") {
+                                $("#" + errorElementId).text("الحقل مطلوب");
+                                $("#" + inputId + "-code").val("");
+                                window[listsIsTrueOrNot] = false;
+                            }
+                        }
+                    }
+                });
+            } else {
+                $input.on("blur keypress", function (e) {
+                    if (e.type === "blur" || (e.type === "keypress" && e.which === 13)) {
+                        const inputValue = $(this).val();
+                        const matchedItem = dataList.find(item =>
+                            (item.textAr && item.textAr === inputValue) ||
+                            (item.textEn && item.textEn === inputValue)
+                        );
+                        if (matchedItem) {
+                            $("#" + inputId + "-code").val(matchedItem.value);
+                            $("#" + errorElementId).text('');
+                            window[listsIsTrueOrNot] = true;
+                        } else {
+                            $("#" + inputId + "-code").val("");
+                            $input.attr('data-other-lang', "");
+                        }
+                    }
+                });
+            }
+        }
+        
+        $(document).ready(function () {
+            setupAutocomplete("Region-city-tenant", "autocomplete-Cities1", dataLists.Cities, "Region-city-tenant-error", "listsIsTrueOrNotRenter", true);
+            setupAutocomplete("nationality-Renter", "autocomplete-Nationalities1", dataLists.Nationalities, "nationality-Renter-error", "listsIsTrueOrNotRenter", true);
+            setupAutocomplete("tenant-workplace", "autocomplete-workplace1", dataLists.WorkPlace, "tenant-workplace-error", "listsIsTrueOrNotRenter", false);
+
+            setupAutocomplete("Region-city-driver", "autocomplete-Cities2", dataLists.Cities, "Region-city-driver-error", "listsIsTrueOrNotDriver", true);
+            setupAutocomplete("nationality-Driver", "autocomplete-Nationalities2", dataLists.Nationalities, "nationality-Driver-error", "listsIsTrueOrNotDriver", true);
+            setupAutocomplete("driver-workplace", "autocomplete-workplace2", dataLists.WorkPlace, "driver-workplace-error", "listsIsTrueOrNotDriver", false);
+
+            setupAutocomplete("Region-city-addDriver", "autocomplete-Cities3", dataLists.Cities, "Region-city-addDriver-error", "listsIsTrueOrNotAddDriver", true);
+            setupAutocomplete("nationality-AddDriver", "autocomplete-Nationalities3", dataLists.Nationalities, "nationality-AddDriver-error", "listsIsTrueOrNotAddDriver", true);
+            setupAutocomplete("addDriver-workplace", "autocomplete-workplace3", dataLists.WorkPlace, "addDriver-workplace-error", "listsIsTrueOrNotAddDriver", false);
+
+            setupAutocomplete("country", "autocomplete-country", dataLists.Countries, "country-error", "listsIsTrueOrNotCountry", true);
+        });
+
+    
+    </script>
