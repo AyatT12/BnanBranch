@@ -1,0 +1,120 @@
+.video-help-btn {
+    position: fixed;
+    top: 110px;
+    left: 16px;
+    z-index: 2;
+    width: 48px;
+    height: 48px;
+    padding: 0;
+    border: 0;
+    border-radius: 50%;
+    background: #39629C;
+    color: #fff;
+    font-size: 1.4rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, .25);
+    cursor: pointer;
+    transition: transform .2s, background .2s;
+}
+
+.video-help-btn img {
+    width: 25px;
+}
+
+.video-help-btn[hidden] {
+    display: none;
+}
+
+.video-help-btn:hover {
+    transform: scale(1.1);
+    background: #223b5e;
+}
+
+.video-help-btn:focus-visible {
+    outline: 3px solid #333;
+    outline-offset: 2px;
+}
+
+@media (max-width: 1199px) {
+    .video-help-btn {
+        top: auto;
+        bottom: 65px;
+    }
+}
+
+/* ==================modal=========================== */
+
+#videoModal {
+    font-family: 'Cairo', Tahoma, Arial, sans-serif;
+}
+
+#videoModal .modal-content {
+    background: #fff;
+    border: 3px solid #e8a317;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+#videoModal .modal-header {
+    background: #fff;
+    direction: ltr;
+    gap: 16px;
+    padding: 1rem;
+    border: 0;
+    border-bottom: 1px solid #dee2e6;
+}
+
+#videoModal .branch-video-heading {
+    margin-left: auto;
+    display: flex;
+    align-items: center;
+    color: #3d6cb9;
+}
+
+#videoModal .btn-close {
+    flex-shrink: 0;
+    width: 15px;
+    height: 15px;
+    box-sizing: border-box;
+    padding: 0 !important;
+    background-size: 15px 15px !important;
+}
+
+/* Keep the same width as CAS; the video's own ratio determines its height. */
+#videoModal .branch-video-frame {
+    width: 100%;
+    background: #000;
+}
+
+#videoModal .branch-video-frame video {
+    width: 100%;
+    height: auto;
+    display: block;
+    background: #000;
+}
+
+#videoModal .branch-video-placeholder {
+    min-height: min(52vh, 480px);
+    padding: 40px 24px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 22px;
+    background: #fff;
+    color: #39629C;
+    font-size: 1rem;
+    line-height: 1.8;
+    text-align: center;
+}
+
+#videoModal .branch-video-placeholder img {
+    box-sizing: content-box;
+    width: 42px;
+    height: 42px;
+    padding: 22px;
+    border-radius: 50%;
+    background: #39629C;
+}
